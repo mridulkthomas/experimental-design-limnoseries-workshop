@@ -32,6 +32,3 @@ Open access link: https://www.annualreviews.org/content/journals/10.1146/annurev
 ## License
 - Code: MIT (see `LICENSE`)
 - Teaching materials: CC BY-NC-SA 4.0 (see `LICENSE-CC-BY-NC-SA-4.0.txt`)
-
-## How to cite
-TO BE ADDED 
